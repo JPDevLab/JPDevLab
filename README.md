@@ -1,7 +1,5 @@
 <div align="center">
 
-# Juan Pablo Acevedo
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1500&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=Backend+Developer;Software+Engineering+Student" alt="Backend Developer and Software Engineering Student" />
 
 Building REST APIs and data-driven systems with Python and Java.
